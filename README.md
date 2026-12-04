@@ -61,8 +61,18 @@ Ces manipulations utilisent la base Firebase configurée dans le projet : l’aj
 | [Hoodie ERIS](images_test/hoodie-eris.png) | Haut |
 | [Pantalon ERIS](images_test/pantalon-eris.png) | Pantalon |
 | [Sneaker ERIS](images_test/sneaker-eris.png) | Chaussures |
+| [T-shirt noir](images_test/haut-tee-noir.png) | Haut |
+| [Hoodie gris](images_test/haut-hoodie-gris.png) | Haut |
+| [T-shirt blanc](images_test/haut-tee-blanc.png) | Haut |
+| [Cargo noir](images_test/pantalon-cargo-noir.png) | Pantalon |
+| [Jogging gris](images_test/pantalon-jogging-gris.png) | Pantalon |
+| [Jean gris](images_test/pantalon-jean.png) | Pantalon |
+| [Short de sport](images_test/short-sport-noir.png) | Short |
+| [Short cargo](images_test/short-cargo-gris.png) | Short |
+| [Sneaker running](images_test/chaussures-runner.png) | Chaussures |
+| [Sneaker blanche](images_test/chaussures-blanche.png) | Chaussures |
 
-La catégorie est une **prédiction** : elle peut être incorrecte. Le modèle prévoit aussi la classe `Short`, mais aucune image de short n’est fournie dans ce dossier. Les images ci-dessus ont été créées pour le projet ; elles ne constituent pas un jeu d’évaluation complet.
+La catégorie est une **prédiction** : elle peut être incorrecte. Les images ci-dessus ont été créées pour le projet ; elles ne constituent pas un jeu d’évaluation complet.
 
 ## 4. Fonctionnement du modèle
 
