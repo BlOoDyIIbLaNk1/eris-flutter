@@ -12,9 +12,16 @@ ERIS est une application de démonstration de type boutique de vêtements. Elle 
 - Flutter **3.50.1** avec Dart **3.14.0** (versions utilisées pour la compilation du projet).
 - Une connexion Internet pour récupérer les dépendances et accéder à Firebase.
 - Un navigateur compatible WebGL, par exemple Chrome ou Firefox. Le projet a été utilisé sur le Web ; les autres plateformes n’ont pas été validées dans ce guide.
-- Un compte de test déjà présent dans la collection Firestore `users`. Il n’y a pas de page de création de compte dans l’application. Les identifiants peuvent être demandés à l’auteur **par un canal privé**.
+- Un des comptes de test ci-dessous. Il n’y a pas de page de création de compte dans l’application.
 
 Le projet contient la configuration du projet Firebase utilisé pour le TP. L’accès et le bon fonctionnement dépendent de la disponibilité de ce projet et de ses règles Firestore. Pour utiliser un autre projet Firebase, il faut le configurer et adapter les données et les règles correspondantes.
+
+## Comptes de test
+
+| Login | Mot de passe |
+| --- | --- |
+| `jason` | `jason123` |
+| `lucia` | `lucia123` |
 
 ## 2. Lancer le projet en local
 
@@ -42,18 +49,7 @@ flutter build web --release
 
 Le résultat est placé dans `build/web`. Le dépôt contient également une configuration GitHub Actions qui construit l’application avec le préfixe `/eris-flutter/` et la publie sur GitHub Pages après un push sur `main`.
 
-## 3. Parcours de test
-
-1. Démarrer l’application et se connecter avec un compte de test existant.
-2. Dans **Acheter**, consulter les vêtements et cliquer sur un article pour voir ses détails.
-3. Sur la page de détail, cliquer sur **Ajouter au panier** ; ouvrir ensuite l’onglet **Panier** pour voir la sélection, son total et retirer un article.
-4. Ouvrir **Profil** pour consulter ou modifier les informations du compte. Le bouton **Ajouter un vêtement** se trouve sur cette page.
-5. Cliquer sur **Choisir une image**, sélectionner une image du dossier `images_test`, puis attendre la catégorie prédite.
-6. Renseigner le titre, la taille, la marque et un prix entier, puis cliquer sur **Valider**. L’article est enregistré dans Firestore et apparaît dans la collection.
-
-Ces manipulations utilisent la base Firebase configurée dans le projet : l’ajout d’un article, les changements de profil et le panier modifient les données de cette base.
-
-### Images fournies
+## 3. Images de test
 
 | Image | Catégorie attendue |
 | --- | --- |
@@ -108,9 +104,6 @@ L’image enregistrée est réduite si nécessaire, convertie en JPEG puis stock
 
 La connexion actuelle recherche dans `users` un document correspondant au login et au mot de passe. Les messages d’échec de connexion sont envoyés dans la **console du navigateur** ; dans le navigateur, utiliser F12 → Console pour les consulter.
 
-## 6. Limites du prototype
+## 6. Crédits
 
-- La connexion actuelle compare un mot de passe enregistré dans Firestore : il s’agit d’une solution de TP, **pas d’une authentification adaptée à la production**. Pour une vraie application, utiliser Firebase Authentication et des règles Firestore appropriées.
-- La qualité de la classification dépend des images et ne garantit pas une catégorie correcte pour tous les articles.
-- La page GitHub Pages requiert une connexion réseau et l’accès au projet Firebase. Un échec de connexion peut être diagnostiqué dans la console du navigateur.
-- Les images de fond GTA VI utilisées dans l’interface proviennent de la galerie officielle Rockstar Games ; elles sont distinctes des images ERIS fournies pour tester le modèle.
+Les images de fond GTA VI utilisées dans l’interface proviennent de la galerie officielle Rockstar Games ; elles sont distinctes des images ERIS fournies pour tester le modèle.
